@@ -1,12 +1,12 @@
-<img src="assets/hero.png" alt="Özer Güzel. I edit videos and build fast apps. Video, Rust, Windows and macOS, open source." width="100%">
+<img src="assets/hero.png" alt="Gelen Medya. We make videos and build fast apps. Video production, Rust, Windows and macOS, open source." width="100%">
 
-### Hi, I'm Özer 👋
+### Hi, we're Gelen Medya 👋
 
-I edit videos at [Gelen Medya](https://gelenmedya.com) and build software on the side: mostly fast desktop apps in Rust, free and open source. I like tools that get out of the way and never make you wait.
+[Gelen Medya](https://gelenmedya.com) is a video production studio. Next to the videos we build software: fast desktop apps in Rust, free and open source, made to get out of the way and never make you wait. Run by Özer Güzel.
 
-<img src="assets/tools.png" alt="What I work with: Rust, TypeScript, Next.js, Tauri, GPUI, DaVinci Resolve, After Effects" width="100%">
+<img src="assets/tools.png" alt="What we work with: DaVinci Resolve, After Effects, Rust, TypeScript, Next.js, GPUI" width="100%">
 
-### What I'm building
+### What we're building
 
 <a href="https://github.com/gelenmedya/rustyfiles"><img src="https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/cover.png" alt="rustyfiles: a file manager for Windows and macOS that never freezes. Written in Rust. 100,000 items opened in 281 ms." width="100%"></a>
 
