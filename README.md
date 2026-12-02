@@ -4,6 +4,8 @@
 
 [Gelen Medya](https://gelenmedya.com) is a video production studio. Next to the videos we build software: fast desktop apps in Rust, free and open source, made to get out of the way and never make you wait. Run by Özer Güzel.
 
+**Open to work.** We take on projects and roles of any size: desktop apps in Rust (GPUI), websites and web apps in Next.js, custom software, and video production. Remote, or relocation to Europe, the US or Canada. Write to **gelenmedya [at] gmail [dot] com** with what you have in mind.
+
 <img src="assets/tools.png" alt="What we work with: DaVinci Resolve, After Effects, Rust, TypeScript, Next.js, GPUI" width="100%">
 
 ### What we're building
