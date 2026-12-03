@@ -1,4 +1,4 @@
-<img src="assets/hero.png" alt="Gelen Medya. We make videos and build fast apps. Video production, Rust, Windows and macOS, open source." width="100%">
+<img src="assets/hero.png" alt="Gelen Medya. We make videos and build fast apps. Video production, Rust, Next.js, Windows and macOS, open source." width="100%">
 
 ### Hi, we're Gelen Medya 👋
 
