@@ -10,7 +10,7 @@
 
 ### What we're building
 
-<a href="https://github.com/gelenmedya/rustyfiles"><img src="https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/cover.png" alt="rustyfiles: a file manager for Windows and macOS that never freezes. Written in Rust. 100,000 items opened in 281 ms." width="100%"></a>
+<a href="https://github.com/gelenmedya/rustyfiles"><img src="https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/cover.png" alt="rustyfiles: a file manager for Windows and macOS that never freezes. Written in Rust. 100,000 items opened in 105 ms." width="100%"></a>
 
 **[rustyfiles](https://github.com/gelenmedya/rustyfiles)**, a file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews, its own copy engine and a Dock.
 
