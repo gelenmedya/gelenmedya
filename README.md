@@ -14,7 +14,7 @@
 
 **[rustyfiles](https://github.com/gelenmedya/rustyfiles)**, a file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews, its own copy engine and a Dock.
 
-<img src="assets/speed.png" alt="rustyfiles against File Explorer: 8 times faster to open a 100,000-file folder, 14 times faster to copy 10,000 small files, 9 times faster to extract a ZIP of 10,000 files." width="100%">
+<img src="assets/speed.png" alt="rustyfiles against File Explorer: 11 times faster to open a 100,000-file folder, 17 times faster to copy 10,000 small files, 8 times faster to extract a ZIP of 10,000 files." width="100%">
 
 <a href="https://github.com/gelenmedya/hyperdownload"><img src="assets/hyperdownload.png" alt="hyperdownload: the download manager add-on of rustyfiles" width="49%"></a>&nbsp;<a href="https://github.com/gelenmedya/rarchive"><img src="assets/rarchive.png" alt="rarchive: a fast pure-Rust RAR / ZIP / 7z reader" width="49%"></a>
 
